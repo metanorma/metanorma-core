@@ -15,4 +15,9 @@ gem "rubocop", "~> 1"
 gem "rubocop-performance"
 gem "simplecov", "~> 0.15"
 
+group :development, :test do
+  gem "rubocop-rake"
+  gem "rubocop-rspec"
+end
+
 eval_gemfile("Gemfile.devel") rescue nil
